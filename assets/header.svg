@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="OldBulls 寻找犄角的牛">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14161A"/><stop offset="55%" stop-color="#1B1816"/><stop offset="100%" stop-color="#241B18"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#CC463C"/><stop offset="60%" stop-color="#E0715F"/><stop offset="100%" stop-color="#CC463C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="0" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#line)"/>
+  <g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif">
+    <text x="72" y="118" fill="#F6F1EA" font-size="52" font-weight="700" letter-spacing="1">OldBulls · 寻找犄角的牛</text>
+    <text x="72" y="176" fill="#E8B4AC" font-size="25" font-weight="500">把 AI 做成一支能干活的小团队，而不是一个聊天框。</text>
+    <text x="72" y="222" fill="#9A9189" font-size="18">Not another chat box — a small team of agents with roles, rules and reviews.</text>
+  </g>
+  <g fill="#CC463C" opacity="0.9">
+    <circle cx="1090" cy="86" r="5"/><circle cx="1118" cy="86" r="5"/><circle cx="1146" cy="86" r="5"/>
+  </g>
+</svg>

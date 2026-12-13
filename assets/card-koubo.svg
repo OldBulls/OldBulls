@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="koubo-lab">
+  <defs>
+    <linearGradient id="ckoubo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#CC463C14"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="199" rx="18" fill="url(#ckoubo)" stroke="#CC463C33"/>
+  <rect x="0" y="0" width="6" height="200" rx="3" fill="#CC463C"/>
+  <g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif">
+    <text x="44" y="66" fill="#1A1512" font-size="30" font-weight="800">koubo-lab</text>
+    <text x="44" y="112" fill="#3F3730" font-size="20" font-weight="600">口播工坊：文案进，可发布的短视频出</text>
+    <text x="44" y="148" fill="#8A8078" font-size="16">Script in, publishable talking-head video out — voice, captions, cover, package</text>
+    <text x="44" y="178" fill="#CC463C" font-size="14" font-weight="700">Python · FFmpeg · 不用视频模型</text>
+  </g>
+</svg>

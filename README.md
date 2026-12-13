@@ -1,69 +1,76 @@
-<div align="center">
+<a href="https://github.com/OldBulls"><img src="assets/header.svg" width="100%" alt="OldBulls · 寻找犄角的牛 —— 把 AI 做成一支能干活的小团队，而不是一个聊天框"></a>
 
-# OldBulls · 寻找犄角的牛
+<b>在公开中把 AI 落地成真正能用的东西：一支有分工、有纪律、能互相审稿的 Agent 团队。</b><br>
+<b>Bringing frontier AI down to earth: a small team of agents with roles, rules and reviews.</b>
 
-**把 AI 做成一支能干活的小团队，而不是一个聊天框。**
+<a href="https://github.com/OldBulls?tab=repositories"><img src="https://img.shields.io/github/stars/OldBulls?style=for-the-badge&logo=github&label=stars&color=d4b064" alt="total stars"></a> <a href="https://github.com/OldBulls?tab=followers"><img src="https://img.shields.io/github/followers/OldBulls?style=for-the-badge&logo=github&label=followers&color=cc463c" alt="followers"></a> <a href="https://github.com/OldBulls/dsbot-hive"><img src="https://img.shields.io/badge/AI%20%E5%9B%A2%E9%98%9F%E5%BA%95%E5%BA%A7-dsbot--hive-5663DC?style=for-the-badge&logo=github&logoColor=white" alt="dsbot-hive"></a> <a href="https://github.com/OldBulls/koubo-lab"><img src="https://img.shields.io/badge/%E5%8F%A3%E6%92%AD%E5%B7%A5%E5%9D%8A-koubo--lab-CC463C?style=for-the-badge&logo=github&logoColor=white" alt="koubo-lab"></a>
 
-<p>
-  <a href="https://github.com/OldBulls/dsbot-hive"><img alt="AI 团队底座" src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90-AI%20%E5%9B%A2%E9%98%9F%E5%BA%95%E5%BA%A7-5663DC?style=flat-square"></a>
-  <a href="https://github.com/OldBulls/koubo-lab"><img alt="口播工坊" src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90-%E5%8F%A3%E6%92%AD%E5%B7%A5%E5%9D%8A-D45044?style=flat-square"></a>
-  <img alt="Agent" src="https://img.shields.io/badge/AI%20Agent-%E5%A4%9A%20Bot%20%E5%8D%8F%E4%BD%9C-14161A?style=flat-square">
-  <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-6E7681?style=flat-square">
-</p>
+<img src="assets/divider.svg" width="100%" alt="">
 
-</div>
+## 🐝 我在做什么
 
----
+**一个人 + 一堆 AI 助手 → 一支有分工的团队。** 我关心的不是"套个壳聊两句"，而是工程问题：多个 Agent 怎么各管一摊、怎么不互相踩、产出怎么可验证、每天重复的活怎么真自动化掉。
 
-## 我在做什么
+**One person + many AI assistants → an actual team.** Not a chat wrapper: who owns which files, how they avoid stepping on each other, how output gets verified, and how the daily grind really disappears.
 
-**把「一个人 + 一堆 AI 助手」组织成一支有分工、有纪律、能互相审稿的团队。**
+<img src="assets/divider.svg" width="100%" alt="">
 
-不是又一个套壳聊天工具。我关心的是工程问题：怎么让多个 Agent 各自负责一摊、怎么让它们不互相踩、怎么让产出可验证、怎么把每天重复的活真正自动化掉。
+## 🚀 开源项目
 
-- 🐝 **多 Bot 协作底座**：主助理拆活、架构出方案、研发施工、审计挑错，各司其职
-- 🧠 **个人知识库**：外部内容自动采集 → 提炼 → 沉淀成可检索的结构化笔记
-- 🎬 **内容生产线**：选题 → 图文/视频 → 多平台草稿，最后一下由人点发布
-- 🖥 **本地工作台**：把上面这些变成每天能看的界面，而不是一堆命令行
+<a href="https://github.com/OldBulls/dsbot-hive"><img src="assets/card-dsbot.svg" width="100%" alt="dsbot-hive：给 DeepSeek Harness + DS Bot 装一支 AI 团队"></a>
 
-## 开源项目
+**一条提示词，装完一支团队。** 主助理拆活、架构出方案、研发施工、审计挑错；再配个人知识库、本地工作台与自动备份巡检。四语文档，Windows / macOS / Linux 都能装。
 
-| 项目 | 是什么 | 技术 |
-|---|---|---|
-| **[dsbot-hive](https://github.com/OldBulls/dsbot-hive)** | 给 DeepSeek Harness + DS Bot 装一支 AI 团队：多 Bot 分工、知识库、工作台、自动备份与巡检。一条提示词装完，四语文档。 | JavaScript · Node |
-| **[koubo-lab](https://github.com/OldBulls/koubo-lab)** | 口播工坊：文案进，可直接发布的竖屏/横屏短视频出——配音、逐词字幕、卡点、封面、发布包全程代码生成，不用视频模型。 | Python · FFmpeg |
-| **[openclaw-tutorial-docs](https://github.com/OldBulls/openclaw-tutorial-docs)** | OpenClaw 实战教程公开版：多 Agent 协作、集成、运维与排障。 | Markdown |
-| **[mission-control](https://github.com/OldBulls/mission-control)** | 多 Agent 协作的监控看板。 | HTML |
-| **[weex-connector-python](https://github.com/OldBulls/weex-connector-python)** | Weex 交易所的轻量 Python 连接器。 | Python |
-| **[swift-weibo](https://github.com/OldBulls/swift-weibo)** | 微博客户端练习。 | Swift |
+**One prompt, one team.** Roles for planning, building and red-team review, plus a personal knowledge base, a local workbench and automated backup checks. Docs in 4 languages; runs on Windows, macOS and Linux.
 
-> 私有仓库里还有一些不出现在这里的工程：自媒体增长工作台、网盘资料管理系统、量化交易平台。它们要么含真实运营数据，要么是内部二开，不外放。
+<a href="https://github.com/OldBulls/dsbot-hive"><img src="https://img.shields.io/badge/▶_%E7%9C%8B_README-Read_the_docs-5663DC?style=for-the-badge" alt="Read the docs"></a>
+<a href="https://github.com/OldBulls/dsbot-hive"><img src="https://img.shields.io/github/stars/OldBulls/dsbot-hive?style=for-the-badge&logo=github&label=dsbot-hive&color=5663DC" alt="stars"></a>
 
-## 我在用的东西
+<img src="assets/divider.svg" width="100%" alt="">
 
-<p>
-  <img alt="Node" src="https://img.shields.io/badge/Node.js-22%2B-4B5563?style=flat-square&logo=node.js&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3.11%2B-4B5563?style=flat-square&logo=python&logoColor=white">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
-  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white">
-  <img alt="Obsidian" src="https://img.shields.io/badge/Obsidian-483699?style=flat-square&logo=obsidian&logoColor=white">
-  <img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white">
-</p>
+<a href="https://github.com/OldBulls/koubo-lab"><img src="assets/card-koubo.svg" width="100%" alt="koubo-lab：把文案变成可直接发布的短视频"></a>
 
-## 几条我信的原则
+**文案进，能发的视频出。** 配音、逐词字幕、镜头卡点、封面、多平台发布包，全部代码生成，不依赖视频模型。想换字体换 BGM 自己放进去就行，缺了也会自动降级。
+
+**Script in, publishable video out.** Voice-over, word-level captions, beat-synced cuts, covers and per-platform packages, all generated in code — no video model. Drop in your own fonts or music; it degrades gracefully when missing.
+
+<a href="https://github.com/OldBulls/koubo-lab"><img src="https://img.shields.io/badge/▶_%E7%9C%8B_README-Read_the_docs-CC463C?style=for-the-badge" alt="Read the docs"></a>
+<a href="https://github.com/OldBulls/koubo-lab"><img src="https://img.shields.io/github/stars/OldBulls/koubo-lab?style=for-the-badge&logo=github&label=koubo-lab&color=CC463C" alt="stars"></a>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<a href="https://github.com/OldBulls/openclaw-tutorial-docs"><img src="assets/card-tutorial.svg" width="100%" alt="openclaw-tutorial-docs：多 Agent 协作实战教程"></a>
+
+**37 篇公开版实战教程。** 多 Agent 协作怎么分工、怎么接飞书、怎么运维、踩了什么坑，都在里面，不写空话。
+
+**37 public chapters on multi-agent practice.** Division of labour, Feishu integration, ops and the pitfalls nobody warns you about.
+
+<a href="https://github.com/OldBulls/openclaw-tutorial-docs"><img src="https://img.shields.io/badge/▶_%E5%BC%80%E5%A7%8B%E9%98%85%E8%AF%BB-Start_reading-2F6B3B?style=for-the-badge" alt="Start reading"></a>
+<a href="https://github.com/OldBulls/openclaw-tutorial-docs"><img src="https://img.shields.io/github/stars/OldBulls/openclaw-tutorial-docs?style=for-the-badge&logo=github&label=docs&color=2F6B3B" alt="stars"></a>
+
+<sub>还有一些没公开的：自媒体增长工作台、网盘资料管理系统、量化交易平台。含真实运营数据或内部二开，所以留在私有仓库。</sub>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 🧰 我常用的
+
+<img src="https://img.shields.io/badge/Node.js-22%2B-4B5563?style=for-the-badge&logo=node.js&logoColor=white" alt="Node"> <img src="https://img.shields.io/badge/Python-3.11%2B-4B5563?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white" alt="Obsidian"> <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg">
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 🧭 几条我信的原则
 
 - **没跑过就是没做完**：报告里区分「实测」和「推断」，不拿推测当结论。
 - **不可逆的动作先停下**：发布、删除、付款这类事，人来点最后一下。
-- **文件所有权先声明**：多 Agent 并行时，先说清谁改哪些文件，比事后解决冲突便宜。
-- **能自动化就别手点**，但自动化的每一步都要留痕、能回滚。
-- **给零基础的人写文档**：能一条命令解决的，不要让他读三页说明。
+- **文件所有权先声明**：多个 Agent 并行时先说清谁改哪些文件，比事后解冲突便宜得多。
+- **自动化必须能回滚**：每一步留痕，坏了一条命令退回上一个绿点。
+- **给零基础的人写文档**：一条命令能解决的，不要让他读三页说明。
 
-## 找我
+<img src="assets/divider.svg" width="100%" alt="">
 
-- 公众号：**程臻的AI笔记**（长文与踩坑复盘都在那儿）
-- 开源项目有问题直接开 Issue，我基本都会回
+## 📮 找我
 
-<div align="center">
-  <sub>「寻找犄角的牛」——路上找智慧，不找热闹。</sub>
-</div>
+- 公众号：**程臻的AI笔记** —— 长文与踩坑复盘都在那儿
+- 项目有问题直接开 Issue，基本都会回
+
+<sub>觉得有用就点个 Star，那是对这类"把 AI 做成工程"的项目最好的支持。</sub>

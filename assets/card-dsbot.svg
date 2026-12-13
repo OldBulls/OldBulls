@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="dsbot-hive">
+  <defs>
+    <linearGradient id="cdsbot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#5663DC14"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="199" rx="18" fill="url(#cdsbot)" stroke="#5663DC33"/>
+  <rect x="0" y="0" width="6" height="200" rx="3" fill="#5663DC"/>
+  <g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif">
+    <text x="44" y="66" fill="#1A1512" font-size="30" font-weight="800">dsbot-hive</text>
+    <text x="44" y="112" fill="#3F3730" font-size="20" font-weight="600">给 DeepSeek Harness + DS Bot 装一支 AI 团队</text>
+    <text x="44" y="148" fill="#8A8078" font-size="16">Multi-bot team, knowledge base, workbench — installed by one prompt</text>
+    <text x="44" y="178" fill="#5663DC" font-size="14" font-weight="700">JavaScript · Node ≥ 22.19 · 四语文档</text>
+  </g>
+</svg>
