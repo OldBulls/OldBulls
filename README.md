@@ -57,54 +57,6 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<a href="https://github.com/OldBulls/openclaw-tutorial-docs"><img src="assets/card-tutorial.svg" width="100%" alt="openclaw-tutorial-docs：多 Agent 协作实战教程"></a>
+<sub>📦 <a href="https://github.com/OldBulls/openclaw-tutorial-docs">openclaw-tutorial-docs</a>（37 篇多 Agent 实战教程）已归档——内容写于上一代工具链，留作历史参考。</sub>
 
-**37 篇公开版实战教程。** 多 Agent 协作怎么分工、怎么接飞书、怎么运维、踩了什么坑，都在里面，不写空话。
 
-**37 public chapters on multi-agent practice.** Division of labour, Feishu integration, ops and the pitfalls nobody warns you about.
-
-<a href="https://github.com/OldBulls/openclaw-tutorial-docs"><img src="https://img.shields.io/badge/▶_%E5%BC%80%E5%A7%8B%E9%98%85%E8%AF%BB-Start_reading-2F6B3B?style=for-the-badge" alt="Start reading"></a>
-<a href="https://github.com/OldBulls/openclaw-tutorial-docs"><img src="https://img.shields.io/github/stars/OldBulls/openclaw-tutorial-docs?style=for-the-badge&logo=github&label=docs&color=2F6B3B" alt="stars"></a>
-
-<details>
-<summary><b>还有一些没公开的（点开看）</b></summary>
-
-自媒体增长工作台、网盘资料管理系统、量化交易平台——含真实运营数据或内部二开，所以留在私有仓库。
-
-</details>
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## ✍️ 我在写
-
-公众号「程臻的AI笔记」写长文与踩坑复盘，挑两篇你可能最用得上的：
-
-- [**别让网盘资料继续吃灰：我用 Vibe Coding 在飞书里搭了一座个人知识空间**](https://mp.weixin.qq.com/s/zGtbWpR6B0x7WBJB_OZhsg)
-- [**199 的课上线三天被 9.9 倒卖，云点播流量费一年烧掉上万：教培与知识博主交付踩坑复盘**](https://mp.weixin.qq.com/s/ZMhqkQh9v9cRoF5gKzIJIw)
-
-<sub>不追热点，只写自己真跑过的东西；能复现的步骤才写进去。</sub>
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## 🧰 我常用的
-
-<img src="https://img.shields.io/badge/Node.js-22%2B-4B5563?style=for-the-badge&logo=node.js&logoColor=white" alt="Node"> <img src="https://img.shields.io/badge/Python-3.11%2B-4B5563?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white" alt="Obsidian"> <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg">
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## 🧭 几条我信的原则
-
-- **没跑过就是没做完**：报告里区分「实测」和「推断」，不拿推测当结论。
-- **不可逆的动作先停下**：发布、删除、付款这类事，人来点最后一下。
-- **文件所有权先声明**：多个 Agent 并行时先说清谁改哪些文件，比事后解冲突便宜得多。
-- **自动化必须能回滚**：每一步留痕，坏了一条命令退回上一个绿点。
-- **给零基础的人写文档**：一条命令能解决的，不要让他读三页说明。
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## 📮 找我
-
-- 公众号：**程臻的AI笔记** —— 长文与踩坑复盘都在那儿
-- 项目有问题直接开 Issue，基本都会回
-
-<sub>觉得有用就点个 Star，那是对这类"把 AI 做成工程"的项目最好的支持。</sub>
