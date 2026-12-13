@@ -5,6 +5,8 @@
 
 <a href="https://github.com/OldBulls?tab=repositories"><img src="https://img.shields.io/github/stars/OldBulls?style=for-the-badge&logo=github&label=stars&color=d4b064" alt="total stars"></a> <a href="https://github.com/OldBulls?tab=followers"><img src="https://img.shields.io/github/followers/OldBulls?style=for-the-badge&logo=github&label=followers&color=cc463c" alt="followers"></a> <a href="https://github.com/OldBulls/dsbot-hive"><img src="https://img.shields.io/badge/AI%20%E5%9B%A2%E9%98%9F%E5%BA%95%E5%BA%A7-dsbot--hive-5663DC?style=for-the-badge&logo=github&logoColor=white" alt="dsbot-hive"></a> <a href="https://github.com/OldBulls/koubo-lab"><img src="https://img.shields.io/badge/%E5%8F%A3%E6%92%AD%E5%B7%A5%E5%9D%8A-koubo--lab-CC463C?style=for-the-badge&logo=github&logoColor=white" alt="koubo-lab"></a>
 
+<img src="assets/achievements.svg" width="100%" alt="OldBulls 成就卡：3 个 Stars、7 个公开仓库、4 种语言、44 次近一年提交">
+
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## 🐝 我在做什么
