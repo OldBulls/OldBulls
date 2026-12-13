@@ -11,7 +11,7 @@
   <a href="https://www.douyin.com/user/MS4wLjABAAAAmfW2_wVwnRuj6JJwAf9P_mBno7S_1hIaiAR1pyFLDbxzYYArJkdBzwgdCFn6Gc05"><img src="https://img.shields.io/badge/%E6%8A%96%E9%9F%B3-%E7%A8%8B%E7%94%84%E7%9A%84AI%E7%AC%94%E8%AE%B0-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="抖音 · 程臻的AI笔记"></a>
   <a href="https://www.xiaohongshu.com/user/profile/6a2838540000000001006c01"><img src="https://img.shields.io/badge/%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E7%A8%8B%E7%94%84%E7%9A%84AI%E7%AC%94%E8%AE%B0-FF2442?style=for-the-badge&logo=xiaohongshu&logoColor=white" alt="小红书 · 程臻的AI笔记"></a>
   <a href="https://space.bilibili.com/3546570437954171"><img src="https://img.shields.io/badge/B%E7%AB%99-%E7%A8%8B%E7%94%84%E7%9A%84AI%E7%AC%94%E8%AE%B0-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white" alt="B站 · 程臻的AI笔记"></a>
-  <a href="https://mp.weixin.qq.com/s/ZMhqkQh9v9cRoF5gKzIJIw"><img src="https://img.shields.io/badge/%E5%85%AC%E4%BC%97%E5%8F%B7-%E7%A8%8B%E7%94%84%E7%9A%84AI%E7%AC%94%E8%AE%B0-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="公众号 · 程臻的AI笔记"></a>
+  <a href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzYzOTgxMjIyNQ==&amp;scene=500#wechat_redirect"><img src="https://img.shields.io/badge/%E5%85%AC%E4%BC%97%E5%8F%B7-%E7%A8%8B%E7%94%84%E7%9A%84AI%E7%AC%94%E8%AE%B0-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="公众号 · 程臻的AI笔记"></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
