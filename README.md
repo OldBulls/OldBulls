@@ -14,6 +14,15 @@
   <a href="https://mp.weixin.qq.com/s/zGtbWpR6B0x7WBJB_OZhsg"><img src="https://img.shields.io/badge/%E5%85%AC%E4%BC%97%E5%8F%B7-%E7%A8%8B%E7%94%84%E7%9A%84AI%E7%AC%94%E8%AE%B0-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="公众号 · 程臻的AI笔记"></a>
 </p>
 
+<p align="center">
+  <a href="#-我在做什么">我在做什么</a> ·
+  <a href="#-开源项目">开源项目</a> ·
+  <a href="#-我在写">我在写</a> ·
+  <a href="#-我常用的">技术栈</a> ·
+  <a href="#-几条我信的原则">原则</a> ·
+  <a href="#-找我">找我</a>
+</p>
+
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## 🐝 我在做什么
@@ -57,7 +66,23 @@
 <a href="https://github.com/OldBulls/openclaw-tutorial-docs"><img src="https://img.shields.io/badge/▶_%E5%BC%80%E5%A7%8B%E9%98%85%E8%AF%BB-Start_reading-2F6B3B?style=for-the-badge" alt="Start reading"></a>
 <a href="https://github.com/OldBulls/openclaw-tutorial-docs"><img src="https://img.shields.io/github/stars/OldBulls/openclaw-tutorial-docs?style=for-the-badge&logo=github&label=docs&color=2F6B3B" alt="stars"></a>
 
-<sub>还有一些没公开的：自媒体增长工作台、网盘资料管理系统、量化交易平台。含真实运营数据或内部二开，所以留在私有仓库。</sub>
+<details>
+<summary><b>还有一些没公开的（点开看）</b></summary>
+
+自媒体增长工作台、网盘资料管理系统、量化交易平台——含真实运营数据或内部二开，所以留在私有仓库。
+
+</details>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## ✍️ 我在写
+
+公众号「程臻的AI笔记」写长文与踩坑复盘，挑两篇你可能最用得上的：
+
+- [**别让网盘资料继续吃灰：我用 Vibe Coding 在飞书里搭了一座个人知识空间**](https://mp.weixin.qq.com/s/zGtbWpR6B0x7WBJB_OZhsg)
+- [**199 的课上线三天被 9.9 倒卖，云点播流量费一年烧掉上万：教培与知识博主交付踩坑复盘**](https://mp.weixin.qq.com/s/ZMhqkQh9v9cRoF5gKzIJIw)
+
+<sub>不追热点，只写自己真跑过的东西；能复现的步骤才写进去。</sub>
 
 <img src="assets/divider.svg" width="100%" alt="">
 

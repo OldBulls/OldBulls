@@ -1,0 +1,37 @@
+name: update-achievements
+
+on:
+  schedule:
+    - cron: '20 1 * * *'   # 每天 UTC 01:20（北京时间 09:20）
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/update-achievements.mjs'
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Regenerate achievements card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update-achievements.mjs
+      - name: Commit if changed
+        run: |
+          if git diff --quiet assets/achievements.svg; then
+            echo "无变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/achievements.svg
+          git commit -m "chore: 自动更新成就卡数据"
+          git push
