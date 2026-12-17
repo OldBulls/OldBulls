@@ -2,12 +2,12 @@
   <defs><linearGradient id="abg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#FBF3EF"/></linearGradient></defs>
   <rect x="0.5" y="0.5" width="1199" height="239" rx="20" fill="url(#abg)" stroke="#EADFD6"/>
   <text x="40" y="46" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="20" font-weight="800" fill="#1A1512">🏆 成就卡</text>
-  <text x="1160" y="46" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14" fill="#9A9189">每日自动更新 · 2026-12-16</text>
+  <text x="1160" y="46" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14" fill="#9A9189">每日自动更新 · 2026-12-17</text>
   <g font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif">
     <g transform="translate(40,80)"><text y="44" font-size="44" font-weight="800" fill="#CC463C">3</text><text y="72" font-size="14" fill="#8A8078">累计 Stars</text></g>
     <g transform="translate(300,80)"><text y="44" font-size="44" font-weight="800" fill="#5663DC">8</text><text y="72" font-size="14" fill="#8A8078">公开仓库</text></g>
     <g transform="translate(560,80)"><text y="44" font-size="44" font-weight="800" fill="#2F6B3B">4</text><text y="72" font-size="14" fill="#8A8078">语言</text></g>
-    <g transform="translate(820,80)"><text y="44" font-size="44" font-weight="800" fill="#8A6220">135</text><text y="72" font-size="14" fill="#8A8078">近一年提交</text></g>
+    <g transform="translate(820,80)"><text y="44" font-size="44" font-weight="800" fill="#8A6220">139</text><text y="72" font-size="14" fill="#8A8078">近一年提交</text></g>
   </g>
   <line x1="40" y1="190" x2="1160" y2="190" stroke="#EFE5DC"/>
   <g font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14" fill="#5A5148">
